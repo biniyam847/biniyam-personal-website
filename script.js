@@ -12,3 +12,26 @@ button.addEventListener("click",
         
     }
 )
+const menuBtn = document.getElementById("menu-btn");
+const nav = document.querySelector("#header nav");
+const year = document.getElementById("year");
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
+
+menuBtn.addEventListener("click", function () {
+    nav.classList.toggle("active");
+    if (nav.classList.contains("active")) {
+        menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+    } else {
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+});
+
+nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        nav.classList.remove("active");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+});

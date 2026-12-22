@@ -21,6 +21,10 @@ body.dark-mode #header nav a{
 body.dark-mode #header nav a:hover{
     color:#28bdf8;
 }
+body.dark-mode #header button{
+    color: white;
+}
+
 body.dark-mode  #home{
     background-color:#1b213a;
 }
@@ -209,6 +213,13 @@ background-color: transparent;
 }
 #header button i{
     font-size: 15px;
+}
+#menu-btn{
+    display: none;
+    cursor: pointer;
+}
+#ld-btn{
+    cursor: pointer;
 }
 
 #cv{
@@ -912,6 +923,387 @@ textarea::placeholder{
 
 .back-to-top:hover {
     color: #4169e1;
+}
+
+@media (max-width: 1024px) {
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    #header {
+        padding: 0 24px;
+    }
+
+    #home {
+        padding: 100px 24px 50px;
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    .home-image {
+        margin-left: 0;
+    }
+
+    .home-image img {
+        width: 340px;
+        height: 340px;
+    }
+
+    #about {
+        padding: 90px 24px;
+        gap: 32px;
+    }
+
+    .about-image img {
+        width: 320px;
+        height: auto;
+    }
+
+    .about-card {
+        width: auto;
+        flex: 1;
+    }
+
+    #skill {
+        padding: 90px 24px 60px;
+    }
+
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skill-card {
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    #project {
+        padding: 90px 24px 60px;
+    }
+
+    .project-grid {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #contact {
+        padding: 90px 24px 60px;
+    }
+
+    .contact-container {
+        gap: 30px;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 500px;
+        box-sizing: border-box;
+    }
+
+    input,
+    textarea,
+    .form-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 768px) {
+    #header {
+        padding: 0 16px;
+        height: 64px;
+    }
+
+    #header h1 {
+        font-size: 20px;
+    }
+
+    #cv {
+        display: none;
+    }
+    #ld-btn {
+    margin-left: auto;
+    margin-right: 34px;
+}
+
+    #menu-btn {
+        display: block;
+    }
+
+    #header button i {
+        font-size: 18px;
+    }
+
+    #header nav {
+        position: fixed;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        background-color: white;
+        padding: 10px 0 16px;
+        display: none;
+    }
+
+    body.dark-mode #header nav {
+        background-color: #020617;
+    }
+
+    #header nav.active {
+        display: flex;
+    }
+
+    #header nav a {
+        width: 100%;
+        text-align: center;
+        padding: 12px 0;
+        font-size: 16px;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        padding: 95px 20px 50px;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .home-content {
+        margin-top: 24px;
+        max-width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .home-content h2 {
+        font-size: 22px;
+    }
+
+    .description {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .home-image {
+        margin-top: 10px;
+        margin-left: 0;
+    }
+
+    .home-image img {
+        width: 260px;
+        height: 260px;
+    }
+
+    #about {
+        flex-direction: column;
+        padding: 70px 20px;
+        text-align: center;
+        min-height: auto;
+        gap: 24px;
+    }
+
+    .about-side {
+        margin-top: 0;
+    }
+
+    .about-side p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .about-section {
+        margin-top: 10px;
+    }
+
+    .about-section > p {
+        margin-right: 0;
+    }
+
+    .about-section-cards {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-card {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    #skill {
+        padding: 70px 20px;
+        min-height: auto;
+    }
+
+    #skill > h2 {
+        font-size: 28px;
+    }
+
+    #skill > p br {
+        display: none;
+    }
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .skill-list {
+        flex-wrap: wrap;
+    }
+
+    #project {
+        padding: 70px 20px;
+        min-height: auto;
+    }
+
+    .project-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .project-tools {
+        flex-wrap: wrap;
+    }
+
+    .project-buttons {
+        display: flex;
+        align-items: center;
+        padding: 0 10px;
+    }
+
+    .demo-btn {
+        flex: 1;
+        padding: 8px 16px;
+        text-align: center;
+    }
+
+    .project-buttons .github-btn {
+        margin-left: 0;
+        padding: 8px 12px;
+    }
+
+    #contact {
+        padding: 70px 20px;
+        min-height: auto;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-info {
+        max-width: 100%;
+    }
+
+    .contact-info > div {
+        height: auto;
+        min-height: 50px;
+    }
+
+    .contact-form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    input,
+    textarea,
+    .form-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form-btn {
+        padding: 10px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    #home {
+        padding: 90px 16px 40px;
+    }
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h2 {
+        font-size: 19px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .about-section h3 {
+        font-size: 22px;
+    }
+
+    .about-btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 0;
+    }
 }
 
 
