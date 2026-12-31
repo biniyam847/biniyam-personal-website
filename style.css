@@ -355,6 +355,252 @@ background-color: transparent;
     cursor: pointer;
     box-shadow: 0px 0px 20px #020617;
 }
+/* =================================
+   EDUCATION & EXPERIENCE
+================================= */
+
+#experience {
+    min-height: 100vh;
+    padding: 90px 8%;
+    background-color: #F8FAFC;
+    color: #17214c;
+}
+
+/* Section Heading */
+
+#experience .section-heading {
+    margin-bottom: 33px;
+    text-align: left;
+}
+
+#experience .section-heading h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 9px;
+    color: #17214c;
+}
+
+#experience .section-heading p {
+    max-width: 570px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #526071;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Two Panel Layout */
+
+.journey {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Panels */
+
+.journey-panel {
+    min-height: 280px;
+    background-color: #ffffff;
+    border: 1px solid #edf0f3;
+    border-top: 2px solid #38bdf8;
+    padding: 25px 23px;
+}
+
+/* Panel Labels */
+
+.journey-label {
+    display: block;
+    text-align: center;
+    color: #38a9d6;
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 35px;
+}
+
+/* Panel Content */
+
+.journey-content h3 {
+    color: #17214c;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.journey-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px 12px;
+    margin-bottom: 15px;
+}
+
+.journey-info span {
+    color: #64748b;
+    font-size: 11px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.journey-info span:first-child {
+    color: #17214c;
+}
+
+.journey-info span:not(:first-child)::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    background-color: #38bdf8;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.journey-content p {
+    color: #526071;
+    font-size: 13px;
+    line-height: 1.65;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Technology List */
+
+.technology-list {
+    margin-top: 17px;
+    padding-top: 15px;
+    border-top: 1px solid #edf0f3;
+}
+
+.technology-heading {
+    display: block;
+    color: #64748b;
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.technology-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.technology-tags span {
+    padding: 4px 9px;
+    border: 1px solid #e5e9ed;
+    background-color: #ffffff;
+    color: #17214c;
+    font-family: monospace;
+    font-size: 10px;
+}
+
+/* Dark Mode */
+
+body.dark-mode #experience {
+    background-color: #13182e;
+    color: #ffffff;
+}
+
+body.dark-mode #experience .section-heading h2 {
+    color: #ffffff;
+}
+
+body.dark-mode #experience .section-heading p {
+    color: #aab4c8;
+}
+
+body.dark-mode .journey-panel {
+    background-color: #17214c;
+    border-color: #26345f;
+    border-top-color: #38bdf8;
+}
+
+body.dark-mode .journey-content h3,
+body.dark-mode .journey-info span:first-child {
+    color: #ffffff;
+}
+
+body.dark-mode .journey-info span,
+body.dark-mode .journey-content p,
+body.dark-mode .technology-heading {
+    color: #aab4c8;
+}
+
+body.dark-mode .technology-list {
+    border-color: #344267;
+}
+
+body.dark-mode .technology-tags span {
+    background-color: #13182e;
+    border-color: #344267;
+    color: #dbeafe;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    #experience {
+        padding: 80px 5%;
+    }
+
+    .journey {
+        gap: 20px;
+    }
+
+    .journey-panel {
+        padding: 23px 18px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    #experience {
+        min-height: auto;
+        padding: 70px 6%;
+    }
+
+    #experience .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .journey {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .journey-panel {
+        min-height: auto;
+        padding: 25px 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #experience {
+        padding: 60px 20px;
+    }
+
+    #experience .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .journey-label {
+        margin-bottom: 28px;
+    }
+
+    .journey-content h3 {
+        font-size: 16px;
+    }
+
+}
 
 
 
