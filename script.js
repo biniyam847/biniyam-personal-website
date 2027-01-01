@@ -35,3 +35,11 @@ nav.querySelectorAll("a").forEach(function (link) {
         menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
     });
 });
+// Remove feedback status from URL after displaying the message
+const url = new URL(window.location.href);
+
+if (url.searchParams.has("status")) {
+    url.searchParams.delete("status");
+
+    window.history.replaceState({}, document.title, url.pathname + url.hash);
+}

@@ -1,8 +1,41 @@
+
+<?php
+
+$status = $_GET["status"] ?? "";
+
+$feedback = "";
+switch ($status) {
+    case "success":
+        $feedback = "Your message has been sent successfully!";
+        break;
+
+    case "empty":
+        $feedback = "Please fill in all fields.";
+        break;
+
+    case "invalid_name":
+        $feedback = "Please enter a valid name.";
+        break;
+
+    case "invalid_email":
+        $feedback = "Please enter a valid email address.";
+        break;
+
+    case "message_too_long":
+        $feedback = "Your message is too long.";
+        break;
+
+    case "error":
+        $feedback = "Something went wrong. Please try again.";
+        break;
+}
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="v=iewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biniyam Desalegn portfolio</title>
     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="stylesheet" href="./style.css">
@@ -431,20 +464,27 @@
                 </div>
             </div>
             <div class="contact-form">
-                <form method="" action="">
+                <?php if (!empty($feedback)): ?>
+    <div class="form-feedback">
+        <?= htmlspecialchars($feedback) ?>
+    </div>
+<?php endif; ?>
+                <form action="backend/contact.php" method="POST">
                     <div class="input-group">
-                        <label for="">Your Name</label>
+                        <label for="name">Your Name</label>
                         <i class="fa-solid fa-user"></i>
-                        <input type="text" name="name" id="" placeholder="enter your name" required>
+                        <input type="text" name="name" id="name" placeholder="Enter your name" required>
+                        
+                        
                     </div>
                     <div class="input-group">
-                        <label for="">Your Email</label>
+                        <label for="email">Your Email</label>
                         <i class="fa-regular fa-envelope"></i>
-                        <input type="email" name="email" id="" placeholder="Enter your email" required>
-                    </div>
+                        <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                        </div>
                     <div>
-                        <label for="">Your Message</label>
-                        <textarea name="message" id="" placeholder="Enter your message...."></textarea>
+                        <label for="message">Your Message</label>
+                        <textarea name="message" id="message" placeholder="Enter your message..." required></textarea>
                     </div>
                     <button type="submit" class="form-btn">Send Message           <i class="fa-solid fa-paper-plane"></i></button>
                 </form>
