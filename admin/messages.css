@@ -150,7 +150,192 @@ td {
     color: #64748b;
     font-size: 13px;
 }
+.view-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    background: #e0f2fe;
+    color: #0369a1;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
 
+.view-btn:hover {
+    background: #bae6fd;
+}
+.message-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.message-details p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.message-details strong {
+    color: #020617;
+}
+
+.full-message {
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.full-message p {
+    margin-top: 10px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 18px;
+    background: #070d25;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.back-btn:hover {
+    background: #17214c;
+}
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-buttons form {
+    margin: 0;
+}
+
+.delete-btn {
+    padding: 7px 14px;
+    background: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #fecaca;
+}
+.feedback-message {
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+    font-size: 14px;
+}
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    transform: translateY(15px);
+    transition: 0.25s ease;
+}
+
+.modal-overlay.active .modal-card {
+    transform: translateY(0);
+}
+
+.modal-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 24px;
+}
+
+.modal-card h2 {
+    margin-bottom: 12px;
+    color: #070d25;
+    font-size: 22px;
+}
+
+.modal-card p {
+    margin-bottom: 25px;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.cancel-btn,
+.confirm-delete-btn {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.confirm-delete-btn {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.cancel-btn:hover {
+    background: #cbd5e1;
+}
+
+.confirm-delete-btn:hover {
+    background: #b91c1c;
+}
 @media (max-width: 600px) {
     .dashboard-header {
         padding: 18px 20px;
